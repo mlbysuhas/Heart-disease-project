@@ -1,4 +1,4 @@
-# 🫀 Heart Disease Prediction using Machine Learning
+# ❤️ Heart Disease Prediction using Machine Learning
 
 📌 Project Overview
 This project focuses on predicting the likelihood of heart disease in patients using machine learning classification techniques. Cardiovascular diseases are one of the leading causes of death globally, and early detection plays a crucial role in improving treatment outcomes. By leveraging historical patient data, this project aims to build an efficient predictive model that can assist in risk assessment.
